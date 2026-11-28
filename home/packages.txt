@@ -39,6 +39,7 @@ pavucontrol
 audacity
 minecraft-launcher
 bitwarden
+lutris
 
 [aur]
 # Password Manager
