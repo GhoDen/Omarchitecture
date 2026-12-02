@@ -40,6 +40,7 @@ audacity
 minecraft-launcher
 bitwarden
 lutris
+tailscale
 
 [aur]
 # Password Manager
