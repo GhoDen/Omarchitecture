@@ -16,7 +16,7 @@
 -- o.bind("SUPER + SHIFT + R", "SSH", "alacritty -e ssh your-server")
 o.bind("SUPER + Q", "Quit Application", hl.dsp.window.close())
 -- o.bind("SUPER + E", "File Manager", { tui = "yazi", focus = true })
-o.bind("SUPER + E", "File Manager", "nautilus")
+o.bind("SUPER + E", "File Manager", "omarchy launch files")
 o.bind("SUPER + B", "Browser", { omarchy = "browser" })
 o.bind("SUPER + C", "Terminal", { omarchy = "terminal" })
 o.bind("SUPER + H", "Toggle window split", hl.dsp.layout("togglesplit"))
@@ -72,6 +72,6 @@ hl.unbind("SUPER + ALT + F")
 -- Dictation keys from before Alt + Space and Right Alt became the defaults.
 -- Remove these lines to give the keys back to applications.
 if o.dictation_installed and o.dictation_installed() then
-  o.bind("SUPER + CTRL + X", "Toggle dictation", "omarchy-dictation toggle")
+  o.rebind("SUPER + CTRL + X", "Toggle dictation", "omarchy-dictation toggle")
   o.bind_hold("F9", "Start dictation (push-to-talk)", "omarchy-dictation start", "Stop dictation (push-to-talk)", "omarchy-dictation stop")
 end
