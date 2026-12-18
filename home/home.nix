@@ -35,15 +35,7 @@ let
     then
       let
         package = inputs.${name}.packages.${pkgs.system}.default;
-        # mark-shot's Rust onig_sys dependency needs the system Oniguruma
-        # library, which its upstream Nix package currently omits.
-        fixedPackage =
-          if name == "markshot"
-          then package.overrideAttrs (old: {
-            buildInputs = (old.buildInputs or []) ++ [ pkgs.oniguruma ];
-          })
-          else package;
-      in [ fixedPackage ]
+      in [ package ]
     else builtins.trace "packages.txt [nix-flake]: '${name}' has no matching flake input in flake.nix — skipping" [];
 
   nixPackages = lib.concatMap resolvePkg collected.nix;

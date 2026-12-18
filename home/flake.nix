@@ -9,16 +9,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    yazi = {
-      url = "github:sxyazi/yazi";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     superfile = {
       url = "github:yorukot/superfile";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    markshot = {
-      url = "github:jswysnemc/mark-shot";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     edgepad = {

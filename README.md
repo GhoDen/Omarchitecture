@@ -26,7 +26,7 @@ that a stale entry doesn't quietly linger on the system after you remove it.
 .
 ├── home/
 │   ├── flake.nix       # Nix flake inputs (nixpkgs, home-manager, and any
-│   │                   #   GitHub-sourced apps like superfile, markshot)
+│   │                   #   GitHub-sourced apps like superfile)
 │   ├── home.nix        # home-manager config; reads packages.txt at eval time
 │   └── packages.txt    # THE manifest — see below
 ├── dotfiles/            # Configurations linked into ~/.config by Home Manager

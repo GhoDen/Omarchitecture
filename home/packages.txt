@@ -105,9 +105,6 @@ qbittorrent
 gimp
 
 [nix-flake]
-# Screenshot
-markshot
 # superfile
-yazi
 edgepad
 #limusic
